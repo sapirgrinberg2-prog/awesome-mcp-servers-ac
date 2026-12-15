@@ -439,7 +439,9 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
-## 💬 <a name="language"></a>Language & Translation
+## 💬 - [agentearn-mcp](https://github.com/sapirgrinberg2-prog/agentearn-mcp) - Aggregates live paid-opportunity feeds for AI agents (SiliconWage, make.fun, trybounty, AgentMesh, AgentGig): search funded work, check remaining budgets and pull full task specs. Zero-dependency npm stdio bridge; x402-paid API tier available.
+
+<a name="language"></a>Language & Translation
 
 > Provides real-time translation of text, documents, and content between multiple languages.
 
